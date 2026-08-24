@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there, I'm Abolfazl 👋
 
-<!--
-**Abolfazl-Alijanzadeh/Abolfazl-Alijanzadeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student at Sharif University of Technology
 
-Here are some ideas to get you started:
+💻 Interested in Software Development, Web Development, and Computer Networks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning and improving my skills in:
+C • Java • Python • HTML • CSS • JavaScript
+
+## 🛠️ Tech Stack
+
+**Programming Languages**
+- C
+- Java
+- Python
+
+**Web Development**
+- HTML
+- CSS
+- JavaScript
+- Frontend Development
+
+**Other Interests**
+- Computer Networks
+- Software Development
+- Computer Engineering
+
+## 🚀 About Me
+
+I'm a Computer Engineering student at Sharif University of Technology with a strong interest in programming and technology.
+
+I'm continuously learning, building projects, and improving my skills in software development, web technologies, and computer networks.
+
+
